@@ -1,0 +1,12 @@
+__pycache__/
+cache/
+results/*.png
+results/*.csv
+results/*.log
+results/*.txt
+results/*.db
+model.json
+model_lgb.txt
+.env
+.claude/
+.sixth/
